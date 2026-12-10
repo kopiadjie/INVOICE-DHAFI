@@ -18,6 +18,7 @@
   font-optical-sizing: auto;
   font-size: 13px;
   font-weight: 400;
+  letter-spacing: 0.09em;
 }
 
 * {
@@ -109,7 +110,6 @@ input {
   margin: 0;
   font-size: clamp(28px, 4vw, 43px);
   font-weight: 400;
-  letter-spacing: -0.07em;
   line-height: 1.2;
 }
 
@@ -126,7 +126,6 @@ input {
   margin: 0 0 9px;
   font-size: 25px;
   font-weight: 700;
-  letter-spacing: -0.07em;
   line-height: 1;
   text-transform: uppercase;
 }
@@ -422,7 +421,6 @@ td:nth-child(5) {
 .amount-due strong {
   font-size: clamp(25px, 3vw, 34px);
   font-weight: 700;
-  letter-spacing: -0.06em;
   white-space: nowrap;
 }
 
