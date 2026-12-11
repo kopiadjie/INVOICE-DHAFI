@@ -35,6 +35,7 @@ body {
 button,
 input {
   font: inherit;
+  letter-spacing: inherit;
 }
 
 .invoice {
