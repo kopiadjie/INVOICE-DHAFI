@@ -5,9 +5,10 @@ subtotal, discount, dan amount due berjalan otomatis. Gunakan tombol
 **cetak / simpan PDF** untuk mencetak invoice atau menyimpannya sebagai PDF.
 Nama PDF mengikuti format `[NOMOR-INVOICE]-[NAMA CUSTOMER] - DIKIT DIKIT VISUAL`;
 browser akan menambahkan ekstensi `.pdf`.
-Untuk menghilangkan URL, tanggal/judul, dan nomor halaman pada PDF hasil cetak,
-aturan cetak memakai margin halaman 0. Jika browser masih menampilkan informasi
-tersebut, nonaktifkan opsi **Headers and footers** pada dialog cetak.
+Halaman cetak memiliki jarak atas 12 mm, termasuk pada halaman lanjutan saat
+invoice otomatis terbagi menjadi beberapa halaman. Untuk menghilangkan URL,
+tanggal/judul, dan nomor halaman pada PDF hasil cetak, nonaktifkan opsi
+**Headers and footers** pada dialog cetak.
 
 ## Jalankan lokal
 
